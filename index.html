@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GRIDLINE — Formula 1, History & Legends</title>
+<meta name="description" content="A sleek static tribute to Formula 1: its history, its 2026 teams and drivers, and the legends who defined the sport.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Progress bar -->
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- Ambient background -->
+<div class="bg-glow bg-glow--red"></div>
+<div class="bg-glow bg-glow--amber"></div>
+<div class="bg-glow bg-glow--blue"></div>
+<div class="speed-lines" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__brand">
+    <span class="nav__brand-mark"></span>
+    GRIDLINE
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#hero">Home</a>
+    <a href="#history">History</a>
+    <a href="#grid">The 2026 Grid</a>
+    <a href="#live">Live</a>
+    <a href="#legends">Legends</a>
+  </nav>
+  <div class="nav__cta">Round 13 · Zandvoort</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero__inner">
+    <p class="hero__eyebrow reveal">The pinnacle of motorsport · est. 1950</p>
+    <h1 class="hero__title">
+      <span class="hero__title-line hero__title-line--1">FORMULA</span>
+      <span class="hero__title-line hero__title-line--2">1</span>
+    </h1>
+    <p class="hero__sub reveal">
+      Sixty years of speed. Eleven teams. Twenty-two drivers. One obsession with the perfect lap.
+    </p>
+    <div class="hero__actions reveal">
+      <a href="#history" class="btn btn--primary">Begin the Journey</a>
+      <a href="#grid" class="btn btn--ghost">Meet the Grid</a>
+    </div>
+  </div>
+
+  <div class="stats" id="stats">
+    <div class="stat reveal">
+      <span class="stat__num" data-count="75">0</span>
+      <span class="stat__label">World Championships</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat__num" data-count="1121">0</span>
+      <span class="stat__label">Grands Prix</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat__num" data-count="11">0</span>
+      <span class="stat__label">Constructors</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat__num" data-count="22">0</span>
+      <span class="stat__label">Drivers on the Grid</span>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>McLAREN</span><span>FERRARI</span><span>RED BULL</span><span>MERCEDES</span>
+    <span>WILLIAMS</span><span>RACING BULLS</span><span>ASTON MARTIN</span><span>HAAS</span>
+    <span>AUDI</span><span>ALPINE</span><span>CADILLAC</span><span>McLAREN</span><span>FERRARI</span>
+    <span>RED BULL</span><span>MERCEDES</span><span>WILLIAMS</span><span>RACING BULLS</span>
+    <span>ASTON MARTIN</span><span>HAAS</span><span>AUDI</span><span>ALPINE</span><span>CADILLAC</span>
+  </div>
+</div>
+
+<!-- HISTORY -->
+<section class="section history" id="history">
+  <div class="section__head">
+    <p class="section__tag reveal">Chapter 01</p>
+    <h2 class="section__title reveal">A History Written in<br><em>Speed</em></h2>
+    <p class="section__lead reveal">
+      From the windswept circuits of post-war Europe to the ground-effect monsters of today — the story of the World Championship is the story of the 20th and 21st centuries in motion.
+    </p>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline__rail" aria-hidden="true"></div>
+
+    <article class="tl-item reveal">
+      <div class="tl-item__year">1950</div>
+      <div class="tl-item__card">
+        <h3>The First World Championship</h3>
+        <p>Eleven Grands Prix across Europe and America launch the Formula One World Championship at Silverstone. Giuseppe Farina wins the inaugural title in an Alfa Romeo.</p>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-item__year">1950s</div>
+      <div class="tl-item__card">
+        <h3>The Maestro</h3>
+        <p>Juan Manuel Fangio wins five titles in seven years, a record that would stand for half a century. His elegance and precision define the sport's first golden age.</p>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-item__year">1960s</div>
+      <div class="tl-item__card">
+        <h3>Lotus & the Groundbreakers</h3>
+        <p>Jim Clark and Colin Chapman revolutionise engineering. The Lotus 49 introduces the stressed engine and wings arrive — F1 becomes an aerodynamic arms race.</p>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-item__year">1970s</div>
+      <div class="tl-item__card">
+        <h3>Ground Effect & Rivalries</h3>
+        <p>The Lotus 79 harnesses ground effect; Hunt and Lauda trade titles in one of sport's greatest duels. Niki Lauda's miraculous comeback defines an era of courage.</p>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-item__year">1980s</div>
+      <div class="tl-item__card">
+        <h3>Turbo Power, Senna & Prost</h3>
+        <p>Turbocharged engines reach over 1,000 bhp as Alain Prost and Ayrton Senna engage in a ruthless rivalry. Imola 1988: Senna's fabled Monaco qualifying lap.</p>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-item__year">1990s</div>
+      <div class="tl-item__card">
+        <h3>The Schumacher Era Begins</h3>
+        <p>Michael Schumacher wins back-to-back titles with Benetton in 1994 and 1995, then begins a decade of dominance. Engineering, fitness and data enter a new age.</p>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-item__year">2000s</div>
+      <div class="tl-item__card">
+        <h3>Ferrari's Red Empire</h3>
+        <p>Schumacher and Ferrari claim five consecutive championships (2000–2004), rewriting the record books and turning the scarlet cars into a global phenomenon.</p>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-item__year">2010s</div>
+      <div class="tl-item__card">
+        <h3>The Hybrid Revolution</h3>
+        <p>Sebastian Vettel takes four straight titles with Red Bull, then Mercedes and Lewis Hamilton dominate the hybrid era, winning eight constructors' crowns in a row.</p>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-item__year">2021</div>
+      <div class="tl-item__card">
+        <h3>The Season That Changed Everything</h3>
+        <p>Max Verstappen ends Hamilton's reign in a winner-takes-all Abu Dhabi finale, the most dramatic title decider in decades and the start of a new dynasty.</p>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-item__year">2026</div>
+      <div class="tl-item__card">
+        <h3>A New Rules Era</h3>
+        <p>Eleven teams line up under radically new regulations — active aerodynamics, lighter cars and sustainable fuels. Cadillac joins the grid and Lando Norris defends the crown as champion.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- GRID -->
+<section class="section grid-section" id="grid">
+  <div class="section__head">
+    <p class="section__tag reveal">Chapter 02</p>
+    <h2 class="section__title reveal">The 2026<br><em>Grid</em></h2>
+    <p class="section__lead reveal">
+      Eleven constructors, twenty-two drivers, zero patience. Hover the cards to feel the livery — every chassis, every number, every name.
+    </p>
+  </div>
+
+  <div class="teams" id="teams"><!-- injected by script.js --></div>
+</section>
+
+<!-- LIVE TIMING -->
+<section class="section live" id="live">
+  <div class="section__head">
+    <p class="section__tag reveal">Track Live</p>
+    <h2 class="section__title reveal">Live <em>Timing</em></h2>
+    <p class="section__lead reveal">
+      Driver positions, gaps and lap times streamed straight from the OpenF1 API — drawn live around the circuit silhouette.
+    </p>
+  </div>
+
+  <div class="live__toolbar reveal">
+    <div class="live__status" id="liveStatus">
+      <span class="live__dot" id="liveDot"></span>
+      <span id="liveStatusText">Connecting to OpenF1…</span>
+    </div>
+    <div class="live__session-meta">
+      <span id="liveCircuit">—</span>
+      <span id="liveSession" class="mono">—</span>
+    </div>
+    <button class="btn btn--ghost btn--sm" id="liveRefresh" type="button">⟳ Refresh</button>
+  </div>
+
+  <div class="live__grid reveal">
+    <div class="card live__map">
+      <div class="card__head">
+        <span id="liveCircuitHead">Circuit</span>
+        <span id="liveLapCount" class="mono">Lap —</span>
+      </div>
+      <div class="live__trackwrap">
+        <svg id="liveTrack" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid meet">
+          <path id="liveTrackGlow" d="" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path id="liveTrackOutline" d="" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+          <line id="liveStartLine" x1="0" y1="0" x2="0" y2="0" stroke="#fff" stroke-width="4" stroke-dasharray="6 6"></line>
+          <g id="liveCars"></g>
+        </svg>
+        <div class="live__hint" id="liveHint">Waiting for telemetry…</div>
+      </div>
+    </div>
+
+    <div class="card live__board">
+      <div class="card__head">
+        <span>Leaderboard</span>
+        <span id="liveClock" class="mono">--:--</span>
+      </div>
+      <div class="live__rows" id="liveRows">
+        <div class="live__empty">Loading…</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card live__laps reveal" id="liveLapsCard" hidden>
+    <div class="card__head">
+      <span id="liveLapsTitle">Lap times</span>
+      <button class="btn btn--ghost btn--sm" id="liveLapsClose" type="button">✕</button>
+    </div>
+    <div class="live__laps-grid" id="liveLaps"></div>
+  </div>
+
+  <p class="live__note reveal">
+    Unofficial data by <a href="https://openf1.org" target="_blank" rel="noopener">OpenF1</a>. Free tier replays completed sessions from 2023 onward;
+    during a live race weekend real-time streaming requires an OpenF1 sponsorship key. The board degrades gracefully and never breaks the rest of the site.
+  </p>
+</section>
+
+<!-- LEGENDS -->
+<section class="section legends" id="legends">
+  <div class="section__head">
+    <p class="section__tag reveal">Chapter 03</p>
+    <h2 class="section__title reveal">The <em>Legends</em></h2>
+    <p class="section__lead reveal">
+      Eleven titles between three men. Champions who bent records, circuits and history itself to their will.
+    </p>
+  </div>
+
+  <div class="legends__wrap">
+    <!-- Legend card : Max Verstappen -->
+    <article class="legend reveal" style="--c:#e10600;--c2:#ff6a00;">
+      <div class="legend__num">1</div>
+      <div class="legend__body">
+        <h3 class="legend__name">Max Verstappen</h3>
+        <p class="legend__meta">Netherlands · Red Bull Racing · Born 1997</p>
+        <p class="legend__bio">
+          The youngest driver ever to start a Grand Prix, Verstappen shattered the sport's era of dominance with relentless aggression and razor-sharp instinct.
+          Four consecutive world titles — 2021, 2022, 2023 and 2024 — were built on the most dominant season ever seen: 19 wins in a single year.
+        </p>
+        <ul class="legend__stats">
+          <li><strong>4</strong> World Championships</li>
+          <li><strong>63+</strong> Race Wins</li>
+          <li><strong>10</strong> Consecutive Wins (record)</li>
+          <li><strong>19</strong> Wins in a single season (record)</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Legend card : Lewis Hamilton -->
+    <article class="legend reveal" style="--c:#00a2ff;--c2:#e10600;">
+      <div class="legend__num">44</div>
+      <div class="legend__body">
+        <h3 class="legend__name">Lewis Hamilton</h3>
+        <p class="legend__meta">Great Britain · Ferrari · Born 1985</p>
+        <p class="legend__bio">
+          Seven world championships, more race wins and pole positions than any driver in history. From a record-breaking rookie year in 2007 to a
+          decade of Mercedes dominance, Hamilton redefined the standard for excellence — and in 2025 took on the ultimate challenge in scarlet red.
+        </p>
+        <ul class="legend__stats">
+          <li><strong>7</strong> World Championships</li>
+          <li><strong>105</strong> Race Wins (record)</li>
+          <li><strong>104</strong> Pole Positions (record)</li>
+          <li><strong>200+</strong> Podiums</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Legend card : Sebastian Vettel -->
+    <article class="legend reveal" style="--c:#0600c4;--c2:#00c4ff;">
+      <div class="legend__num">5</div>
+      <div class="legend__body">
+        <h3 class="legend__name">Sebastian Vettel</h3>
+        <p class="legend__meta">Germany · Aston Martin (retired) · Born 1987</p>
+        <p class="legend__bio">
+          The youngest champion in F1 history at 23, Vettel won four consecutive titles with Red Bull between 2010 and 2013, stringing together
+          the longest winning streak the sport had ever seen. A nine-time winner on the spin, and a beloved ambassador of the sport in retirement.
+        </p>
+        <ul class="legend__stats">
+          <li><strong>4</strong> World Championships</li>
+          <li><strong>53</strong> Race Wins</li>
+          <li><strong>9</strong> Consecutive Wins (record)</li>
+          <li><strong>57</strong> Pole Positions</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__brand">GRIDLINE</div>
+  <p>Fan-made, static, and dependency-free. Built with pure HTML, CSS & JavaScript.</p>
+  <p class="footer__fine">Not affiliated with Formula 1, the FIA, or any team. 2026 season data as published by the FIA.</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="live.js"></script>
+</body>
+</html>
